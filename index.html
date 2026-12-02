@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Ahmad Firdaus">
+  <meta name="description" content="Personal website and resume of Ahmad Firdaus - IMD318 individual project, UiTM.">
+  <title>Home | Ahmad Firdaus - IMD318 Portfolio</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Barlow:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body id="top">
+
+<a class="skip" href="#main">Skip to main content</a>
+
+<!-- TOP STRIP: info, search and accessibility options -->
+<div class="strip">
+  <div class="wrap strip-in">
+    <p class="strip-text">IMD318 Individual Project &middot; UiTM</p>
+    <div class="strip-tools">
+      <form class="search" role="search" onsubmit="return false">
+        <label class="sr" for="q">Search pages</label>
+        <input id="q" type="search" placeholder="Search pages..." autocomplete="off">
+        <ul id="results" class="results"></ul>
+      </form>
+      <details class="a11y">
+        <summary>Accessibility</summary>
+        <div class="a11y-panel" role="toolbar" aria-label="Accessibility options">
+          <button type="button" data-a11y="font-up">Larger text (A+)</button>
+          <button type="button" data-a11y="font-down">Smaller text (A-)</button>
+          <button type="button" data-a11y="textonly" aria-pressed="false">Text only</button>
+          <button type="button" data-a11y="motion" aria-pressed="false">Pause animation</button>
+          <button type="button" data-a11y="reset">Reset</button>
+        </div>
+      </details>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN NAVIGATION -->
+<header class="topbar">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html"><span class="crest" aria-hidden="true">AF</span><span class="brand-name">Ahmad Firdaus<small>My Resume</small></span></a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="biodata.html">Biodata</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="family.html">Family</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="sitemap.html">Sitemap</a></li>
+      </ul>
+    </nav>
+    <a class="btn yellow" href="https://www.instagram.com/fir.ir_?fqnt=MWQ2dWF0cDk1cnk4ZA%3D%3D&utm_source=qr">Contact</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="eyebrow"><span class="live" aria-hidden="true"></span><span id="greeting">Welcome</span> &middot; <span id="clock">--:--:--</span> MYT</p>
+      <h1 id="hero-title">Hi, I'm <em>AHMAD FIRDAUS</em></h1>
+      <p class="tagline"><span id="typed" class="cursor" data-type="SI110's Student &middot; Diploma in Information Management &middot; Part 5"></span></p>
+      <p class="lead">Welcome to my Website. This website where I share my personal background, education, work experience, skills, and achievements. Feel free to explore and get to know more about me and my journey.</p>
+      <p class="actions">
+        <a class="btn yellow" href="biodata.html">About me &rarr;</a>
+        <a class="btn outline" href="#pages">View pages</a>
+      </p>
+    </div>
+    <figure class="hero-photo"><img src="images/fir-formal.jpeg" width="720" height="960" alt="Ahmad Firdaus in formal attire"></figure>
+  </div>
+</section>
+
+<div class="tocbar">
+  <div class="wrap">
+    <nav class="toc" aria-label="Jump to section">
+      <span>Jump to:</span>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#pages">Pages</a>
+    </nav>
+  </div>
+</div>
+
+<section class="band" id="about" aria-labelledby="h-about">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-about">About me</h2></div>
+    <p class="big">I'm <b>Ahmad Firdaus Bin Ahmad Faudzi</b>, or just call me Fir. A SI110's student in UiTM Segamat. This year i am 20 years old. I was born in 2 june 2006 in Kuala Lumpur and live in Shah Alam, Selangor. I am first child from 3 siblings. <p><b>Know more about me by click this button below.</b> </p>
+    <p><a class="btn ghost" href="biodata.html">More about me &rarr;</a></p>
+
+</section>
+<section class="band alt" id="skills" aria-labelledby="h-skills">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-skills">Skills</h2></div>
+    <ul class="rows">
+      <li><h3>Fast Learner</h3><p>Quick to learn new skills and adapt to new tasks.</p></li>
+      <li><h3>Problem Solving</h3><p>Able to identify problems and find suitable solutions.</p></li>
+      <li><h3>Adaptability</h3><p>Able to adjust to new environments and situations.</p></li>
+    </ul>
+  </div>
+</section>
+<section class="band dark" id="pages" aria-labelledby="h-pages">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-pages">Pages</h2></div>
+    <nav class="index" aria-label="List of pages">
+      <a href="biodata.html"><span>02</span><b>Biodata</b><span class="d">Who I am, what I like and what I can do.</span><span class="ar" aria-hidden="true">&rarr;</span></a>
+      <a href="experience.html"><span>03</span><b>Experience</b><span class="d">Where I learn the real way.</span><span class="ar" aria-hidden="true">&rarr;</span></a>
+      <a href="education.html"><span>04</span><b>Education</b><span class="d">Academic journey and results.</span><span class="ar" aria-hidden="true">&rarr;</span></a>
+      <a href="family.html"><span>05</span><b>Family</b><span class="d">The people who shaped who I am today.</span><span class="ar" aria-hidden="true">&rarr;</span></a>
+      <a href="gallery.html"><span>06</span><b>Gallery</b><span class="d">Photos, sound, and video.</span><span class="ar" aria-hidden="true">&rarr;</span></a>
+      <a href="sitemap.html"><span>07</span><b>Sitemap</b><span class="d">A complete map of this site, author details and references.</span><span class="ar" aria-hidden="true">&rarr;</span></a>
+    </nav>
+  </div>
+
+</section>
+</main>
+
+<!-- FOOTER: author, dates and ownership statement -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <section aria-labelledby="f-author">
+        <h2 id="f-author">Author</h2>
+        <address>
+          <b>AHMAD FIRDAUS</b><br>
+          UiTM ID: 2024695874 &middot; Class: JSI1105C<br>
+          Diploma in Information Management (SI110), <abbr title="Universiti Teknologi MARA">UiTM</abbr><br>
+          <a href="mailto:2024695874@student.uitm.edu.my">2024695874@student.uitm.edu.my</a>
+        </address>
+      </section>
+      <section aria-labelledby="f-dates">
+        <h2 id="f-dates">Record</h2>
+        <dl>
+          <dt>Created</dt><dd><time datetime="2026-11-11">11 November 2026</time></dd>
+          <dt>Last updated</dt><dd><time datetime="2026-12-01">1 December 2026</time></dd>
+        </dl>
+      </section>
+      <section aria-labelledby="f-pages">
+        <h2 id="f-pages">Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="biodata.html">Biodata</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="family.html">Family</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="sitemap.html">Sitemap</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="ownership">&copy; 2026 <b>AHMAD FIRDAUS</b>. This website was created as an individual project for the IMD318 course at Universiti Teknologi MARA (UiTM). All content is the property and responsibility of the author. &nbsp;&middot;&nbsp; <a href="#top">&#8593; Back to top</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

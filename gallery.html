@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Ahmad Firdaus">
+  <meta name="description" content="Photo, audio and video gallery of Ahmad Firdaus.">
+  <title>Gallery | Ahmad Firdaus - IMD318 Portfolio</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Barlow:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body id="top">
+
+<a class="skip" href="#main">Skip to main content</a>
+
+<!-- TOP STRIP: info, search and accessibility options -->
+<div class="strip">
+  <div class="wrap strip-in">
+    <p class="strip-text">IMD318 Individual Project &middot; UiTM</p>
+    <div class="strip-tools">
+      <form class="search" role="search" onsubmit="return false">
+        <label class="sr" for="q">Search pages</label>
+        <input id="q" type="search" placeholder="Search pages..." autocomplete="off">
+        <ul id="results" class="results"></ul>
+      </form>
+      <details class="a11y">
+        <summary>Accessibility</summary>
+        <div class="a11y-panel" role="toolbar" aria-label="Accessibility options">
+          <button type="button" data-a11y="font-up">Larger text (A+)</button>
+          <button type="button" data-a11y="font-down">Smaller text (A-)</button>
+          <button type="button" data-a11y="textonly" aria-pressed="false">Text only</button>
+          <button type="button" data-a11y="motion" aria-pressed="false">Pause animation</button>
+          <button type="button" data-a11y="reset">Reset</button>
+        </div>
+      </details>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN NAVIGATION -->
+<header class="topbar">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html"><span class="crest" aria-hidden="true">AF</span><span class="brand-name">Ahmad Firdaus<small>My Resume</small></span></a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biodata.html">Biodata</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="family.html">Family</a></li>
+        <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+        <li><a href="sitemap.html">Sitemap</a></li>
+      </ul>
+    </nav>
+    <a class="btn yellow" href="https://www.instagram.com/fir.ir_?fqnt=MWQ2dWF0cDk1cnk4ZA%3D%3D&utm_source=qr">Contact</a>
+  </div>
+</header>
+
+<main id="main">
+<div class="pagehead">
+  <div class="wrap">
+    <p class="eyebrow"><a href="index.html">Home</a> / Gallery</p>
+    <h1>Gallery</h1>
+    <p class="dim">Photos, sound, and video.</p>
+    <nav class="toc" aria-label="Jump to section">
+      <span>Jump to:</span>
+      <a href="#foto">Photos</a>
+      <a href="#audio">Audio</a>
+      <a href="#video">Video</a>
+    </nav>
+  </div>
+</div>
+<!-- PHOTOS: click for a large view (JS lightbox). Without JS the link opens the image directly. -->
+<section class="band" id="foto" aria-labelledby="h-foto">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-foto">Photos</h2></div>
+    <p class="dim">Life in frame.</p>
+    <div class="gallery">
+      <figure><a class="zoom" href="images/parents.jpeg" data-caption="My backbone"><img src="images/parents.jpeg" alt="Firdaus's parents"></a><figcaption>My backbone</figcaption></figure>
+      <figure><a class="zoom" href="images/fir-with-leo.jpeg" data-caption="Me with my beloved cat, Leo"><img src="images/fir-with-leo.jpeg" alt="Firdaus with his cat"></a><figcaption>Me with my beloved cat, Leo</figcaption></figure>
+      <figure><a class="zoom" href="images/friends.jpeg" data-caption="My friends"><img src="images/friends.jpeg" alt="Firdaus with his friends"></a><figcaption>My friends</figcaption></figure>
+      <figure><a class="zoom" href="images/fir-6.jpeg" data-caption="OOTD"><img src="images/fir-6.jpeg" alt="Outfit of the day"></a><figcaption>OOTD</figcaption></figure>
+      <figure><a class="zoom" href="images/driving.jpeg" data-caption="Chill..."><img src="images/driving.jpeg" alt="Firdaus driving"></a><figcaption>Chill...</figcaption></figure>
+      <figure><a class="zoom" href="images/childhood.jpeg" data-caption="Childhood"><img src="images/childhood.jpeg" alt="Firdaus's childhood Photo"></a><figcaption>Childhood</figcaption></figure>
+      <figure><a class="zoom" href="images/intern PADAT.jpeg" data-caption="Internship at PADAT"><img src="images/intern PADAT.jpeg" alt="Firdaus when his Internship"></a><figcaption>Internship at PADAT</figcaption></figure>
+      <figure><a class="zoom" href="images/fir 7.jpeg" data-caption="Try new things"><img src="images/fir 7.jpeg" alt="Firdaus try archery"></a><figcaption>Try new things</figcaption></figure>
+    
+    </div>
+  </div>
+</section>
+<section class="band alt" id="audio" aria-labelledby="h-audio">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-audio">Audio</h2></div>
+    <div class="media-box">
+      <iframe title="Spotify player" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/3ll9ibqIuK76gLi3xdwkFf?utm_source=generator&amp;theme=0&amp;si=04314d29d420422d" width="100%" height="250" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+<section class="band" id="video" aria-labelledby="h-video">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-video">Video</h2></div>
+    <div class="media-box">
+      <p>My badminton video.</p>
+      <video controls preload="metadata" width="640" height="360">
+        <source src="media/badminton.mp4" type="video/mp4">
+        Your browser does not support the video element.
+        <a href="media/badminton.mp4">Download the video</a>.
+      </video>
+    </div>
+    <p><a class="back" href="#top">&#8593; Back to top</a> &middot; <a class="back" href="sitemap.html">Next: Sitemap &#8594;</a></p>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER: author, dates and ownership statement -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <section aria-labelledby="f-author">
+        <h2 id="f-author">Author</h2>
+        <address>
+          <b>AHMAD FIRDAUS</b><br>
+          UiTM ID: 2024695874 &middot; Class: JSI1105C<br>
+          Diploma in Information Management (SI110), <abbr title="Universiti Teknologi MARA">UiTM</abbr><br>
+          <a href="mailto:2024695874@student.uitm.edu.my">2024695874@student.uitm.edu.my</a>
+        </address>
+      </section>
+      <section aria-labelledby="f-dates">
+        <h2 id="f-dates">Record</h2>
+        <dl>
+          <dt>Created</dt><dd><time datetime="2026-11-11">11 November 2026</time></dd>
+          <dt>Last updated</dt><dd><time datetime="2026-12-01">1 December 2026</time></dd>
+        </dl>
+      </section>
+      <section aria-labelledby="f-pages">
+        <h2 id="f-pages">Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="biodata.html">Biodata</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="family.html">Family</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="sitemap.html">Sitemap</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="ownership">&copy; 2026 <b>AHMAD FIRDAUS</b>. This website was created as an individual project for the IMD318 course at Universiti Teknologi MARA (UiTM). All content is the property and responsibility of the author. &nbsp;&middot;&nbsp; <a href="#top">&#8593; Back to top</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
