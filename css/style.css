@@ -354,6 +354,7 @@ body.no-motion .bar i { width: var(--v); }
   .foot ul { columns: 1; }
   .strip-text { display: none; }
   .strip-in { justify-content: flex-end; }
+  .thumbs img { object-fit: cover; }
 }
 .index a b { display: flex; align-items: center; gap: .6rem; }
 .index .ic { font-size: 1.5rem; line-height: 1; }  
